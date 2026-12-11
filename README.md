@@ -1,5 +1,10 @@
 # CmdStanJ
 
+> **This package has moved.** CmdStanJ is now CmdStan.jl 7, at
+> [github.com/StanJulia/CmdStan.jl](https://github.com/StanJulia/CmdStan.jl).
+> Install it with `Pkg.add("CmdStan")` and replace `using CmdStanJ` by
+> `using CmdStan`. This repository is archived and no longer updated.
+
 One package that runs every CmdStan method (`sample`, `optimize`,
 `variational`, `pathfinder`, `laplace`, `generate_quantities`, `log_prob`,
 `diagnose`) on one compiled model. It succeeds Stan.jl v10 and its packages
